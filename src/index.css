@@ -31,11 +31,7 @@
   }
 
   main {
-    @apply bg-primary relative min-h-screen;
-  }
-
-  header {
-    @apply mt-5 sm:mt-10;
+    @apply bg-primary relative flex min-h-screen flex-col items-center;
   }
 
   header img {
@@ -49,12 +45,10 @@
   }
 
   .wrapper {
-    @apply xs:p-10 relative z-10 mx-auto flex max-w-7xl flex-col px-5 py-12;
+    @apply xs:p-10 relative z-10 flex max-w-7xl flex-col gap-y-20 px-5 py-12;
   }
 
   .trending {
-    @apply mt-20;
-
     & ul {
       @apply hide-scrollbar -mt-10 flex w-full flex-row gap-5 overflow-y-auto;
     }
@@ -98,7 +92,7 @@
   }
 
   .movie-card {
-    @apply bg-dark-100 shadow-light-100/10 rounded-2xl p-5 shadow-inner;
+    @apply bg-dark-100 shadow-light-100/10 flex flex-col gap-4 rounded-2xl p-5 shadow-inner;
 
     & img {
       @apply h-auto w-full rounded-lg;
@@ -109,7 +103,7 @@
     }
 
     & .content {
-      @apply mt-2 flex flex-row flex-wrap items-center gap-2;
+      @apply flex flex-row flex-wrap items-center gap-2;
     }
 
     & .rating {
